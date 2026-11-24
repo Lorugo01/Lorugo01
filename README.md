@@ -263,7 +263,7 @@ Desenvolvedor Backend Pleno que constrói sistemas **de ponta a ponta**: modelag
 <table>
   <tr>
     <td>🎓</td>
-    <td><b>Bacharelado em Engenharia de Software</b><br/><sub>UNDB · 2021–2026 · concluído em julho de 2026</sub></td>
+    <td><b>Bacharelado em Engenharia de Software</b><br/><sub>UNDB · 2021–2026 · colação de grau em junho de 2026</sub></td>
   </tr>
   <tr>
     <td>🌐</td>
